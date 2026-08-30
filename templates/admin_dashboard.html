@@ -8,33 +8,56 @@
 </head>
 <body>
 
-  <header>
-    <div class="container navbar">
-      <div class="logo">
+  <div class="admin-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
         <h1>TastyBite</h1>
-        <p>Admin Dashboard</p>
+        <p>Admin Panel</p>
       </div>
-      <nav class="nav">
-        <a href="{{ url_for('index') }}">Site</a>
-        <span id="adminWhoami" class="admin-whoami"></span>
-        <a href="#" id="logoutBtn">Logout</a>
+
+      <nav class="sidebar-nav">
+        <button class="tab-btn active" data-tab="ordersTab">
+          <span class="nav-icon">📋</span>
+          <span class="nav-label">Orders</span>
+        </button>
+        <button class="tab-btn" data-tab="addOrderTab">
+          <span class="nav-icon">➕</span>
+          <span class="nav-label">Add Order</span>
+        </button>
+        <button class="tab-btn" data-tab="menuTab">
+          <span class="nav-icon">🍽️</span>
+          <span class="nav-label">Menu Items</span>
+        </button>
       </nav>
-    </div>
-  </header>
 
-  <section class="admin-section">
-    <div class="container">
-
-      <div id="dashboardError" class="flash flash-error hidden"></div>
-      <div id="dashboardSuccess" class="flash flash-success hidden"></div>
-
-      <div class="tabs">
-        <button class="tab-btn active" data-tab="ordersTab">Orders</button>
-        <button class="tab-btn" data-tab="addOrderTab">Add Order</button>
-        <button class="tab-btn" data-tab="menuTab">Menu Items</button>
+      <div class="sidebar-footer">
+        <a href="{{ url_for('index') }}" class="sidebar-link">
+          <span class="nav-icon">🌐</span><span class="nav-label">View Site</span>
+        </a>
+        <a href="#" id="logoutBtn" class="sidebar-link logout-link">
+          <span class="nav-icon">🚪</span><span class="nav-label">Logout</span>
+        </a>
       </div>
+    </aside>
 
-      <!-- ORDERS TAB -->
+    <!-- MAIN CONTENT -->
+    <div class="admin-main">
+
+      <header class="admin-topbar">
+        <h2 id="pageTitle">Orders</h2>
+        <div class="topbar-right">
+          <span id="adminWhoami" class="admin-whoami"></span>
+        </div>
+      </header>
+
+      <section class="admin-content">
+
+        <div id="dashboardError" class="flash flash-error hidden"></div>
+        <div id="dashboardSuccess" class="flash flash-success hidden"></div>
+
+        <!-- ORDERS TAB -->
       <div id="ordersTab" class="tab-panel active">
         <h2 class="menu-title">All Orders</h2>
         <div class="table-wrap">
@@ -136,8 +159,9 @@
         </form>
       </div>
 
+      </section>
     </div>
-  </section>
+  </div>
 
   <!-- Edit Menu Item Modal -->
   <div id="editMenuModal" class="modal hidden">
