@@ -1,0 +1,500 @@
+.nav a.active {
+  color: #a0522d;
+  border-bottom: 2px solid #a0522d;
+}
+
+.admin-section {
+  padding: 40px 0 80px;
+  min-height: 70vh;
+}
+
+.flash {
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.flash-success {
+  background-color: #eaf6e6;
+  color: #2e7d32;
+  border: 1px solid #2e7d32;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: flashSlideIn 0.25s ease;
+}
+
+.flash-success::before {
+  content: "✓";
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.flash-error {
+  background-color: #fbe3df;
+  color: #a0322d;
+  border: 1px solid #a0322d;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: flashSlideIn 0.25s ease;
+}
+
+.flash-error::before {
+  content: "✕";
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@keyframes flashSlideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee0cc;
+  vertical-align: top;
+}
+
+.admin-table thead {
+  background-color: #2e4a24;
+  color: #ffffff;
+}
+
+.admin-table tbody tr:hover {
+  background-color: #faf6ee;
+}
+
+.items-list {
+  list-style: none;
+  font-size: 14px;
+  color: #555;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #fff3cd;
+  color: #7a5c00;
+}
+
+.status-cancelled {
+  background-color: #fbe3df;
+  color: #a0322d;
+}
+
+.status-completed {
+  background-color: #e4f3e1;
+  color: #2e4a24;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.inline-form {
+  display: inline-block;
+}
+
+.btn-small {
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.btn-warning {
+  background-color: #c98a1f;
+}
+
+.btn-warning:hover {
+  background-color: #a0522d;
+}
+
+.btn-danger {
+  background-color: #a0322d;
+}
+
+.btn-danger:hover {
+  background-color: #7a1f1c;
+}
+
+.empty-msg {
+  padding: 30px 0;
+  color: #7a6a52;
+}
+
+.empty-msg a {
+  color: #2e4a24;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Admin add-order form */
+.admin-form {
+  max-width: 600px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-form label {
+  font-weight: bold;
+  color: #2e4a24;
+  margin-top: 10px;
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="number"],
+.admin-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.item-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.item-row .item-select {
+  flex: 3;
+}
+
+.item-row .item-qty {
+  flex: 1;
+}
+
+.admin-form .btn {
+  align-self: flex-start;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+}
+
+/* ---------- Login page ---------- */
+.login-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 90px); /* fill the viewport below the header */
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #2e4a24 0%, #3f6330 55%, #a0522d 130%);
+}
+
+.login-card {
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 42px 38px;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  animation: loginPop 0.35s ease;
+}
+
+.login-card .menu-title {
+  text-align: center;
+}
+
+.login-card::before {
+  content: "🔒";
+  display: block;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  color: #7a6a52;
+  margin-bottom: 24px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-card .admin-form {
+  gap: 6px;
+}
+
+.login-card input[type="text"],
+.login-card input[type="password"] {
+  padding: 12px 14px;
+  border: 1.5px solid #e2d9c4;
+  border-radius: 6px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-card input[type="text"]:focus,
+.login-card input[type="password"]:focus {
+  outline: none;
+  border-color: #2e4a24;
+  box-shadow: 0 0 0 3px rgba(46, 74, 36, 0.15);
+}
+
+.login-card .btn {
+  width: 100%;
+  text-align: center;
+  margin-top: 16px;
+  padding: 13px;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.login-card .btn:hover {
+  transform: translateY(-1px);
+}
+
+.login-card .btn:disabled {
+  opacity: 0.7;
+  transform: none;
+  cursor: not-allowed;
+}
+
+@keyframes loginPop {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.admin-whoami {
+  color: #7a6a52;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+/* ---------- Tabs ---------- */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #eee0cc;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #7a6a52;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tab-btn.active {
+  color: #2e4a24;
+  border-bottom-color: #2e4a24;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+/* ---------- Dish photo upload widget ---------- */
+.image-upload {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  background-color: #faf6ee;
+  border: 1.5px dashed #e2d9c4;
+  border-radius: 8px;
+}
+
+.image-preview {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  border: 1px solid #e0d8c3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-preview-icon {
+  font-size: 20px;
+  opacity: 0.5;
+}
+
+.image-preview-text {
+  font-size: 10px;
+  color: #a89a80;
+  text-align: center;
+  padding: 0 4px;
+}
+
+.image-preview.uploading::after {
+  content: "Uploading...";
+  position: absolute;
+  inset: 0;
+  background: rgba(46, 74, 36, 0.75);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4px;
+}
+
+.image-upload-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.file-btn {
+  cursor: pointer;
+  border: none;
+}
+
+.upload-hint {
+  font-size: 12px;
+  color: #7a6a52;
+}
+
+/* Thumbnail shown in the menu items table */
+.menu-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 5px;
+  object-fit: cover;
+  border: 1px solid #e0d8c3;
+  display: block;
+}
+
+.menu-thumb-empty {
+  width: 48px;
+  height: 48px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #faf6ee;
+  border: 1px dashed #e2d9c4;
+  font-size: 18px;
+  opacity: 0.5;
+}
+
+/* ---------- Modal ---------- */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 480px;
+  width: 90%;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* ---------- Custom confirm dialog ---------- */
+.confirm-box {
+  max-width: 380px;
+  text-align: center;
+  animation: loginPop 0.2s ease;
+}
+
+.confirm-icon {
+  width: 52px;
+  height: 52px;
+  line-height: 52px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background-color: #fbe3df;
+  color: #a0322d;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.confirm-box h3 {
+  color: #2e4a24;
+  margin-bottom: 8px;
+}
+
+.confirm-box p {
+  color: #7a6a52;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.confirm-actions {
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.confirm-actions .btn {
+  min-width: 110px;
+}
