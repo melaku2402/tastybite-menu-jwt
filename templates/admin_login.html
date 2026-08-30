@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Login | TastyBite</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <div class="logo">
+        <h1>TastyBite</h1>
+        <p>Admin Login</p>
+      </div>
+      <nav class="nav">
+        <a href="{{ url_for('index') }}">Back to site</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="admin-section login-section">
+    <div class="container">
+      <div class="login-card">
+        <h2 class="menu-title">Admin Login</h2>
+        <p class="login-subtitle">Sign in with your admin credentials to manage orders and the menu.</p>
+
+        <div id="loginError" class="flash flash-error hidden"></div>
+
+        <form id="loginForm" class="admin-form">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required autocomplete="username">
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required autocomplete="current-password">
+
+          <button type="submit" class="btn" id="loginBtn">Log In</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>
